@@ -12,3 +12,4 @@ h2. 二次障害について
 h2. 参考資料
 
 # "すまいるナビゲーター":https://www.smilenavigator.jp/asd/abc/
+# "e-ヘルスネット":https://www.e-healthnet.mhlw.go.jp/information/heart/k-03-005.html
